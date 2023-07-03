@@ -1,4 +1,3 @@
-# Errors
 KittenScript uses custom error codes like `LOST_CAT`, `UNMODIFIABLE_LION`, etc., which may seem a bit confusing at first. Don't worry though, you'll get used to it.
 
 ## `LOST_CAT`
