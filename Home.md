@@ -1,0 +1,2 @@
+# KittenScript
+KittenScript is a language that has a little bit to do with kittens and cats. It has no operators and only supports keywords (don't worry, keywords only count as keywords when they are placed where a keyword is supposed to be).
