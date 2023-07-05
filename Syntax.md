@@ -13,3 +13,6 @@ KittenScript has syntax rules for you to follow:
 `print <text>`
 
 **Note:** `<text>` can be as long as you want, it just has to stay on the current line. Use `!new!` to create a new line. (Replacement for `\n`)
+
+# Clearing the console
+`clear`
