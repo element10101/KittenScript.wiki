@@ -5,3 +5,6 @@ The `LOST_CAT` error means that the variable/constant you are looking for was no
 
 # `UNMODIFIABLE_LION`
 This error is thrown when you try to change a constant variable, as you cannot change constants.
+
+# `INVALID_SHELTER`
+The "cat shelter" (data type) is invalid. The valid data types are `int`, `float`, and `string`.
