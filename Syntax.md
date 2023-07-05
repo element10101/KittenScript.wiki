@@ -1,16 +1,15 @@
 KittenScript has syntax rules for you to follow:
 
-# Terms used below
-`(word1|word2)`: One of `word1` or `word2`.
-`%s`: A string.
-`%e`: An expression.
-
 # Creating variables
-`let %s of type (int|float|string) be %e`
+`let <name> of type <type> be <value>`
 
 # Creating constants
-`const %s of type (int|float|string) is %e`
+`const <name> of type <type> is <value>`
 
 # Setting variables
-`set %s to %e with type (int|float|string)`
+`set <name> to <value> with type <type>`
 
+# Printing to the console
+`print <text>`
+
+**Note:** `<text>` can be as long as you want, it just has to stay on the current line. Use `!new!` to create a new line. (Replacement for `\n`)
